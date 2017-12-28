@@ -1,0 +1,1 @@
+https://github.com/cmy235/MindBind/blob/master/wiki/routes
