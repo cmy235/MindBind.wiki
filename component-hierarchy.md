@@ -24,8 +24,5 @@ App
 ## CardFormContainer (add Question,Answer/ delete card)
 * CardForm
 
-## ProgressContainer
-* ProgressShow
-
 ## DeckSearchIndexContainer
 * DeckSearchIndex
