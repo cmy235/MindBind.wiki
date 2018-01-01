@@ -1,7 +1,7 @@
 # Session Form
 ![](https://github.com/cmy235/MindBind/blob/master/wireframes/05.png)
 
-# Dashboard / Categories Search Form
+# Dashboard / Categories & Deck Search Form
 ![](https://github.com/cmy235/MindBind/blob/master/wireframes/03.png)
 
 # Deck Show
