@@ -1,5 +1,7 @@
 # Users table
 * username
+***
+
 * password_digest
 * session_token
 
@@ -13,3 +15,4 @@
 
 # Categories
 * title
+***
