@@ -1,18 +1,30 @@
+
 # Users table
-* username
-* password_digest
-* session_token
+|column name | data type | details|
+| --- | --- | --- |
+|id|integer|not null, primary key|
+|username|string|not null, indexed|
+|password_digest|string|not null, indexed|
+|session_token|string|not null, indexed|
 
 ***
-# Card table 
-* front (question)
-* back (answer)
+# Cards
+|column name | data type | details|
+| --- | --- | --- |
+|id|integer|not null, primary key|
+|front|string|not null|
+|back|string|not null|
 
-***
 # Decks
-* title
-* category_id 
+|column name | data type | details|
+| --- | --- | --- |
+|id|integer|not null, primary key|
+|title|string|not null|
+|author_id|integer|not null|
+|category_id|integer|not null|
 
-***
 # Categories
-* title
+|column name | data type | details|
+| --- | --- | --- |
+|id|integer|not null, primary key|
+|title|string|not null|
