@@ -14,6 +14,7 @@
 |id|integer|not null, primary key|
 |front|string|not null|
 |back|string|not null|
+|deck_id|integer|not null, indexed foreign key|
 
 # Decks
 |column name | data type | details|
