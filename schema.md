@@ -20,8 +20,8 @@
 | --- | --- | --- |
 |id|integer|not null, primary key|
 |title|string|not null|
-|author_id|integer|not null|
-|category_id|integer|not null|
+|author_id|integer|not null, indexed foreign key|
+|category_id|integer|not null, indexed foreign key|
 
 # Categories
 |column name | data type | details|
